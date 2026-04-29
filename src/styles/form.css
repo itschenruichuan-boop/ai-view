@@ -1,0 +1,290 @@
+.rjsf {
+  --depth-0-padding: 0;
+  --depth-1-padding: 0.75rem;
+  --depth-2-padding: 1.5rem;
+  --depth-3-padding: 2.25rem;
+  --depth-4-padding: 3rem;
+  --depth-5-padding: 3.75rem;
+  --depth-6-padding: 4.5rem;
+  --depth-7-padding: 5.25rem;
+  --depth-8-padding: 6rem;
+  --depth-9-padding: 6.75rem;
+  --depth-10-padding: 7.5rem;
+  font-family: inherit;
+  color: #1f2937;
+}
+
+.rjsf .field {
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.rjsf .field-object,
+.rjsf .field-array {
+  border-left: 2px solid #e5e7eb;
+  padding-left: 1rem;
+  margin-left: 0;
+  margin-bottom: 1.25rem;
+  background: transparent;
+  border-radius: 0;
+}
+
+.rjsf .field-depth-1 { padding-left: var(--depth-1-padding); }
+.rjsf .field-depth-2 { padding-left: var(--depth-2-padding); }
+.rjsf .field-depth-3 { padding-left: var(--depth-3-padding); }
+.rjsf .field-depth-4 { padding-left: var(--depth-4-padding); }
+.rjsf .field-depth-5 { padding-left: var(--depth-5-padding); }
+.rjsf .field-depth-6 { padding-left: var(--depth-6-padding); }
+.rjsf .field-depth-7 { padding-left: var(--depth-7-padding); }
+.rjsf .field-depth-8 { padding-left: var(--depth-8-padding); }
+.rjsf .field-depth-9 { padding-left: var(--depth-9-padding); }
+.rjsf .field-depth-10 { padding-left: var(--depth-10-padding); }
+
+.rjsf .field-object.depth-0 { border-left-color: #6366f1; }
+.rjsf .field-object.depth-1 { border-left-color: #818cf8; }
+.rjsf .field-object.depth-2 { border-left-color: #a5b4fc; }
+.rjsf .field-object.depth-3 { border-left-color: #c7d2fe; }
+.rjsf .field-object.depth-4 { border-left-color: #e0e7ff; }
+
+.rjsf .field-array.depth-0 { border-left-color: #f59e0b; }
+.rjsf .field-array.depth-1 { border-left-color: #fbbf24; }
+.rjsf .field-array.depth-2 { border-left-color: #fcd34d; }
+.rjsf .field-array.depth-3 { border-left-color: #fde68a; }
+.rjsf .field-array.depth-4 { border-left-color: #fef3c7; }
+
+/* Label */
+.rjsf .field-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.375rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rjsf .field-label .field-name {
+  text-transform: capitalize;
+}
+
+.rjsf .field-label .field-type {
+  font-size: 0.625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  background: #f3f4f6;
+  color: #6b7280;
+  line-height: 1.2;
+}
+
+.rjsf .field-label .field-type.type-string { background: #eff6ff; color: #2563eb; }
+.rjsf .field-label .field-type.type-number { background: #f0fdf4; color: #16a34a; }
+.rjsf .field-label .field-type.type-boolean { background: #fefce8; color: #d97706; }
+.rjsf .field-label .field-type.type-object { background: #f5f3ff; color: #7c3aed; }
+.rjsf .field-label .field-type.type-array { background: #fff7ed; color: #ea580c; }
+
+.rjsf .field-required {
+  color: #ef4444;
+  font-size: 0.875rem;
+  margin-left: 0.125rem;
+}
+
+/* Input fields */
+.rjsf input[type="text"],
+.rjsf input[type="number"],
+.rjsf input[type="email"],
+.rjsf input[type="url"],
+.rjsf input[type="password"],
+.rjsf textarea,
+.rjsf select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  background: #fff;
+  color: #111827;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  line-height: 1.5;
+}
+
+.rjsf input:focus,
+.rjsf textarea:focus,
+.rjsf select:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.rjsf input:hover,
+.rjsf textarea:hover,
+.rjsf select:hover {
+  border-color: #c4b5fd;
+}
+
+/* ── Boolean toggle (iOS style) ── */
+.rjsf .boolean-toggle {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem !important;
+  margin-bottom: 0.75rem !important;
+  background: #f9fafb;
+  border: 1.5px solid #f3f4f6;
+  border-radius: 0.75rem;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.rjsf .boolean-toggle:hover {
+  background: #f3f4f6;
+  border-color: #e5e7eb;
+}
+
+.rjsf .boolean-toggle .field-label {
+  margin-bottom: 0 !important;
+  font-size: 0.875rem !important;
+}
+
+.rjsf .boolean-toggle input[type="checkbox"] {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  width: 44px !important;
+  height: 24px !important;
+  min-width: 44px !important;
+  background: #d1d5db !important;
+  border-radius: 12px !important;
+  position: relative !important;
+  cursor: pointer !important;
+  transition: background 0.2s ease !important;
+  border: none !important;
+  outline: none !important;
+  flex-shrink: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+}
+
+.rjsf .boolean-toggle input[type="checkbox"]:checked {
+  background: #6366f1 !important;
+}
+
+.rjsf .boolean-toggle input[type="checkbox"]::before {
+  content: "" !important;
+  position: absolute !important;
+  width: 20px !important;
+  height: 20px !important;
+  background: white !important;
+  border-radius: 50% !important;
+  top: 2px !important;
+  left: 2px !important;
+  transition: left 0.2s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15) !important;
+}
+
+.rjsf .boolean-toggle input[type="checkbox"]:checked::before {
+  left: 22px !important;
+}
+
+/* RJSF generates an extra label/span inside the checkbox widget — hide it */
+.rjsf .boolean-toggle .checkbox label span,
+.rjsf .boolean-toggle .checkbox span {
+  display: none;
+}
+
+/* Regular checkbox inside rjsf (non-boolean override) */
+.rjsf input[type="checkbox"] {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 0.25rem;
+  accent-color: #6366f1;
+  cursor: pointer;
+}
+
+/* ── Array items ── */
+.rjsf .array-item {
+  background: #fafafa;
+  border: 1px solid #f3f4f6;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.rjsf .array-item:hover {
+  border-color: #e5e7eb;
+}
+
+.rjsf .array-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.rjsf .array-item-header span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #f59e0b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.rjsf .array-item-content {
+  min-height: 2rem;
+}
+
+/* Error states */
+.rjsf .field-error input,
+.rjsf .field-error textarea,
+.rjsf .field-error select {
+  border-color: #ef4444;
+}
+
+.rjsf .field-error input:focus,
+.rjsf .field-error textarea:focus,
+.rjsf .field-error select:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.rjsf .error-block {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  color: #dc2626;
+}
+
+.rjsf .help-block {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin-top: 0.25rem;
+}
+
+.rjsf .empty-field {
+  color: #9ca3af;
+  font-style: italic;
+  font-size: 0.8125rem;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+/* Select dropdown */
+.rjsf select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%236b7280' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  padding-right: 2rem;
+}
+
+.rjsf .property-wrapper {
+  margin-bottom: 0.25rem;
+}
+
+.rjsf .field-object .field-object .field-object .field-object .field {
+  margin-bottom: 0.5rem;
+}
